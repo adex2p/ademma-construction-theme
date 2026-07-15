@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" role="img" aria-label="Construction illustration">
+  <rect width="800" height="700" rx="32" fill="#F5F7FB"/>
+  <rect x="80" y="160" width="640" height="360" rx="24" fill="#0D2B52"/>
+  <rect x="120" y="210" width="220" height="180" rx="12" fill="#C89B3C"/>
+  <rect x="360" y="210" width="240" height="120" rx="12" fill="#ffffff" opacity="0.95"/>
+  <rect x="360" y="350" width="240" height="90" rx="12" fill="#ffffff" opacity="0.9"/>
+  <rect x="180" y="420" width="120" height="70" rx="10" fill="#ffffff" opacity="0.9"/>
+  <path d="M110 560h580" stroke="#0D2B52" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="630" cy="185" r="42" fill="#C89B3C"/>
+  <path d="M600 185h60" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M630 156v58" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+</svg>

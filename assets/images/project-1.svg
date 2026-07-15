@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Luxury residential project">
+  <rect width="600" height="400" fill="#EAF1FA"/>
+  <rect x="80" y="120" width="440" height="220" rx="20" fill="#0D2B52"/>
+  <rect x="120" y="170" width="140" height="120" rx="12" fill="#C89B3C"/>
+  <rect x="290" y="170" width="180" height="80" rx="10" fill="#ffffff" opacity="0.95"/>
+  <rect x="290" y="270" width="180" height="40" rx="10" fill="#ffffff" opacity="0.9"/>
+</svg>
