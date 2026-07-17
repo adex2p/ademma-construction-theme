@@ -6,6 +6,14 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
+    if (window.AOS) {
+        window.AOS.init({
+            duration: 800,
+            once: true,
+            offset: 80
+        });
+    }
+
     const counters = document.querySelectorAll('.counter');
     const animateCounters = () => {
         counters.forEach((counter) => {

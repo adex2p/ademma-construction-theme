@@ -65,7 +65,8 @@ a:hover {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    background: linear-gradient(110deg, rgba(13, 43, 82, 0.92), rgba(5, 11, 20, 0.82)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    background:  linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("../images/hero-bg.jpg") center center / cover no-repeat;
     color: var(--white);
     overflow: hidden;
 }
@@ -87,6 +88,14 @@ a:hover {
     font-size: clamp(2.3rem, 4.2vw, 4.2rem);
     font-weight: 800;
     margin-bottom: 1rem;
+    line-height: 1.1;
+}
+
+.hero-subtitle {
+    font-size: clamp(1.15rem, 2vw, 1.45rem);
+    color: #f4d587;
+    margin-bottom: 1rem;
+    font-weight: 600;
 }
 
 .hero-badge {
@@ -143,14 +152,14 @@ a:hover {
     color: var(--white);
 }
 
-.hero-card, .feature-box, .info-card, .project-card, .testimonial-card, .content-card, .map-card, .stat-card, .process-card, .team-card, .before-after-card, .newsletter-card, .contact-form, .faq-item {
+.hero-card, .feature-box, .info-card, .project-card, .testimonial-card, .content-card, .map-card, .stat-card, .process-card, .team-card, .before-after-card, .newsletter-card, .contact-form, .faq-item, .cta-card, .gallery-card {
     background: var(--white);
     border-radius: 18px;
     box-shadow: var(--shadow);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.hero-card:hover, .feature-box:hover, .info-card:hover, .project-card:hover, .testimonial-card:hover, .content-card:hover, .map-card:hover, .stat-card:hover, .process-card:hover, .team-card:hover, .before-after-card:hover, .newsletter-card:hover, .contact-form:hover, .faq-item:hover {
+.hero-card:hover, .feature-box:hover, .info-card:hover, .project-card:hover, .testimonial-card:hover, .content-card:hover, .map-card:hover, .stat-card:hover, .process-card:hover, .team-card:hover, .before-after-card:hover, .newsletter-card:hover, .contact-form:hover, .faq-item:hover, .cta-card:hover, .gallery-card:hover {
     transform: translateY(-6px);
     box-shadow: 0 20px 45px rgba(13, 43, 82, 0.14);
 }
@@ -183,11 +192,16 @@ a:hover {
     font-weight: 700;
 }
 
-.project-card img, .team-card img, .before-after-card img {
+.project-card img, .team-card img, .before-after-card img, .gallery-card img {
     width: 100%;
     height: 220px;
     object-fit: cover;
     border-radius: 12px 12px 0 0;
+}
+
+.gallery-card img {
+    height: 220px;
+    border-radius: 18px;
 }
 
 .team-card img {
@@ -281,6 +295,33 @@ a:hover {
     font-weight: 700;
 }
 
+.service-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent), #f8df96);
+    color: var(--primary);
+    font-size: 1.35rem;
+    margin-bottom: 1rem;
+}
+
+.cta-card {
+    background: linear-gradient(135deg, var(--primary), #163b6b);
+    color: var(--white);
+    padding: 3rem;
+    border-radius: 24px;
+    text-align: center;
+}
+
+.cta-card .btn-primary {
+    background: var(--accent);
+    color: var(--dark);
+    border-color: var(--accent);
+}
+
 .social-links a {
     display: inline-block;
     margin-right: 0.7rem;
@@ -355,5 +396,9 @@ a:hover {
 
     .portfolio-filters {
         justify-content: flex-start;
+    }
+
+    .cta-card {
+        padding: 2rem;
     }
 }
