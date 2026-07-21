@@ -1,5 +1,9 @@
 <?php get_header(); ?>
 
+<h1 style="background:red;color:white;padding:20px;">
+THIS IS THE CORRECT FRONT PAGE
+</h1>
+
 <main id="content">
     <section class="hero-section">
         <div class="hero-overlay"></div>
@@ -158,17 +162,17 @@
     <section id="projects" class="section alt-section py-5">
         <div class="container">
             <div class="section-heading text-center mb-5" data-aos="fade-up">
-                <p class="eyebrow">Featured Projects</p>
-                <h2>Modern projects with premium craftsmanship</h2>
+                <p class="eyebrow">OUR PROJECTS</p>
+                <h2>Delivering Excellence in Every Project</h2>
             </div>
             <div class="masonry-grid row g-4">
                 <?php $projects = array(
-                    array('title' => 'Luxury Residence', 'image' => 'https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80', 'size' => 'large'),
-                    array('title' => 'Commercial Headquarters', 'image' => 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80', 'size' => 'medium'),
-                    array('title' => 'Renovation Upgrade', 'image' => 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80', 'size' => 'medium'),
-                    array('title' => 'Boutique Apartments', 'image' => 'https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=900&q=80', 'size' => 'large'),
-                    array('title' => 'Retail Complex', 'image' => 'https://images.unsplash.com/photo-1472224375729-6e1b6f3ee4a8?auto=format&fit=crop&w=900&q=80', 'size' => 'medium'),
-                    array('title' => 'Modern Villa', 'image' => 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80', 'size' => 'medium')
+                    array('title' => 'Luxury Residential Estate', 'image' => 'https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=900&q=80', 'size' => 'large'),
+                    array('title' => 'Corporate Office Complex', 'image' => 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80', 'size' => 'medium'),
+                    array('title' => 'Building Renovation', 'image' => 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80', 'size' => 'medium'),
+                    array('title' => 'Residential Estate Development', 'image' => 'https://images.unsplash.com/photo-1448630360428-65456885c650?auto=format&fit=crop&w=900&q=80', 'size' => 'large'),
+                    array('title' => 'Shopping Mall Construction', 'image' => 'https://images.unsplash.com/photo-1472224375729-6e1b6f3ee4a8?auto=format&fit=crop&w=900&q=80', 'size' => 'medium'),
+                    array('title' => 'Luxury Smart Home', 'image' => 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80', 'size' => 'medium')
                 ); ?>
                 <?php foreach ($projects as $project) : ?>
                     <div class="col-md-6 col-lg-4 masonry-item <?php echo esc_attr($project['size']); ?>" data-aos="fade-up">
@@ -176,7 +180,7 @@
                             <img src="<?php echo esc_url($project['image']); ?>" alt="<?php echo esc_attr($project['title']); ?>">
                             <div class="p-3">
                                 <h4><?php echo esc_html($project['title']); ?></h4>
-                                <p>Premium development with a modern edge.</p>
+                                <p>Designed and delivered with quality, innovation, and attention to details.</p>
                             </div>
                         </div>
                     </div>
